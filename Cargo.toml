@@ -1,0 +1,21 @@
+[package]
+name = "nexcore-trial"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description = "Universal experimentation framework derived from FDA clinical trial methodology"
+license.workspace = true
+
+[dependencies]
+nexcore-error = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rand = { workspace = true }
+nexcore-chrono = { workspace = true }
+nexcore-id = { workspace = true }
+nexcore-primitives = { workspace = true }
+nexcore-lex-primitiva = { workspace = true }
+
+[lints]
+workspace = true
